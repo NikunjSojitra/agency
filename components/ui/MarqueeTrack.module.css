@@ -1,0 +1,17 @@
+.marqueeContainer {
+  overflow: hidden;
+  white-space: nowrap;
+  display: flex;
+  width: 100%;
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+}
+
+.marqueeContent {
+  display: flex;
+  align-items: center;
+  padding-right: 4rem;
+}

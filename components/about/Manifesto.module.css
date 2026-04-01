@@ -1,0 +1,45 @@
+.section {
+  padding: 16rem 0;
+  background: var(--ink);
+}
+
+@media (min-width: 768px) {
+  .section {
+    padding: 20rem 0;
+  }
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 30% 70%;
+    gap: 14rem;
+  }
+}
+
+.manifestoText {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.manifestoText p {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: var(--text-h3);
+  color: var(--silver);
+  line-height: 2;
+  margin: 0;
+}

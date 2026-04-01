@@ -1,0 +1,117 @@
+.section {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--ink);
+  overflow: hidden;
+  padding: var(--space-section) 0;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.12;
+  z-index: 0;
+}
+
+.image {
+  object-fit: cover;
+}
+
+.container {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+  max-width: var(--container);
+  padding: 0 var(--gutter);
+  display: flex;
+  justify-content: center;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.titleWrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 4rem;
+}
+
+.titleLine1, .titleLine3 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--text-hero);
+  color: var(--parchment);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.titleLine2 {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-style: italic;
+  font-size: var(--text-hero);
+  color: var(--gold);
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+@media (min-width: 768px) {
+  .buttons {
+    flex-direction: row;
+    gap: 3rem;
+  }
+}
+
+.primaryBtn {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--gold);
+  border: 1px solid var(--gold);
+  border-radius: var(--radius-pill);
+  padding: 16px 32px;
+  display: inline-flex;
+  align-items: center;
+  transition: background 0.3s var(--ease-luxury), color 0.3s var(--ease-luxury);
+}
+
+.primaryBtn:hover {
+  background: var(--gold);
+  color: var(--ink);
+}
+
+.arrow {
+  margin-left: 8px;
+  transition: transform 0.3s var(--ease-luxury);
+}
+
+.primaryBtn:hover .arrow {
+  transform: translateX(5px);
+}
+
+.secondaryBtn {
+  font-family: var(--font-ui);
+  font-size: var(--text-body);
+  color: var(--dust);
+  transition: color 0.3s var(--ease-luxury);
+}
+
+.secondaryBtn:hover {
+  color: var(--parchment);
+}

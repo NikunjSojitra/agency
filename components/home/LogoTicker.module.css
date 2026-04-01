@@ -1,0 +1,29 @@
+.tickerSection {
+  background: var(--ink-2);
+  border-top: 1px solid var(--border-dim);
+  border-bottom: 1px solid var(--border-dim);
+  padding: 1.8rem 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.spacer {
+  height: 1rem;
+}
+
+.client {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.2rem;
+  color: var(--dust);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.separator {
+  color: var(--gold);
+  opacity: 0.5;
+  margin: 0 2rem;
+  font-size: 0.8rem;
+}

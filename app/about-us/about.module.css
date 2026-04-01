@@ -1,0 +1,4 @@
+.page {
+  background: var(--ink);
+  min-height: 100vh;
+}

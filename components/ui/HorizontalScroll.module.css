@@ -1,0 +1,19 @@
+.carouselContainer {
+  position: relative;
+  height: 300vh; /* Adjust based on content length */
+}
+
+.stickyContainer {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.carouselTrack {
+  display: flex;
+  gap: var(--space-gap);
+  padding: 0 var(--gutter);
+}

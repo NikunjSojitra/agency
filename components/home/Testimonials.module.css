@@ -1,0 +1,119 @@
+.section {
+  padding: var(--space-section) 0;
+  background: var(--ink);
+  overflow: hidden;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.title {
+  font-size: var(--text-h2);
+  white-space: pre-line;
+}
+
+.carouselContainer {
+  cursor: grab;
+  overflow: visible;
+  padding-left: var(--gutter);
+}
+
+.carousel {
+  display: flex;
+  gap: 2rem;
+  width: max-content;
+}
+
+.card {
+  width: clamp(320px, 36vw, 500px);
+  background: var(--ink-3);
+  border: 1px solid var(--border-dim);
+  border-radius: var(--radius-lg);
+  padding: 3rem 2.8rem;
+  display: flex;
+  flex-direction: column;
+  pointer-events: none; /* Let the container handle drag */
+}
+
+.star {
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-bottom: 2rem;
+}
+
+.quote {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.25rem;
+  color: var(--parchment);
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.authorRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-dim);
+  margin-top: auto;
+}
+
+.avatarWrapper {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.avatar {
+  object-fit: cover;
+}
+
+.authorInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.authorName {
+  font-family: var(--font-ui);
+  font-weight: 400;
+  font-size: var(--text-body);
+  color: var(--parchment);
+}
+
+.authorRole {
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  color: var(--dust);
+}
+
+.progressDots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 4rem;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--border-dim);
+  transition: background-color 0.3s var(--ease-luxury), box-shadow 0.3s var(--ease-luxury);
+}
+
+.activeDot {
+  background-color: var(--gold);
+  box-shadow: 0 0 8px rgba(212, 175, 55, 0.4);
+}

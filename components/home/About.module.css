@@ -1,0 +1,157 @@
+.section {
+  padding: var(--space-section) 0;
+  background: var(--ink);
+}
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4rem;
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: 55% 45%;
+    gap: 6rem;
+  }
+}
+
+.leftCol {
+  position: relative;
+}
+
+.imageWrapper {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.floatingCard {
+  position: absolute;
+  bottom: -20px;
+  left: -20px;
+  background: var(--ink-3);
+  border: 1px solid var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 1.5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  z-index: 10;
+}
+
+@media (max-width: 768px) {
+  .floatingCard {
+    display: none;
+  }
+}
+
+.cardNum {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: 3rem;
+  color: var(--gold);
+  line-height: 1;
+}
+
+.cardText {
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  color: var(--silver);
+  line-height: 1.5;
+}
+
+.rightCol {
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 1024px) {
+  .rightCol {
+    padding-top: 6rem;
+  }
+}
+
+.titleWrapper {
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  font-size: var(--text-h2);
+  color: var(--parchment);
+  line-height: 1.1;
+}
+
+.bodyText {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 380px;
+  margin-bottom: 4rem;
+}
+
+.statsRow {
+  display: flex;
+  gap: 3rem;
+  margin-bottom: 4rem;
+  flex-wrap: wrap;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.statNum {
+  font-family: var(--font-display);
+  font-weight: 300;
+  font-size: var(--text-h2);
+  color: var(--gold);
+  line-height: 1;
+}
+
+.statLabel {
+  font-family: var(--font-ui);
+  font-size: var(--text-small);
+  color: var(--dust);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+}
+
+.cta {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.1rem;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  transition: letter-spacing 0.3s var(--ease-luxury);
+}
+
+.cta:hover {
+  letter-spacing: 0.02em;
+}
+
+.arrow {
+  margin-left: 8px;
+  transition: transform 0.3s var(--ease-luxury);
+}
+
+.cta:hover .arrow {
+  transform: translateX(5px);
+}
