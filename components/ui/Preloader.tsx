@@ -23,7 +23,7 @@ export function Preloader() {
           initial={{ y: 0 }}
           exit={{ y: "-100%" }}
           transition={{ duration: 1.2, ease: LUXURY }}
-          className="fixed inset-0 z-[10000] flex items-center justify-center bg-[var(--ink)]"
+          className="fixed inset-0 z-[10000] flex items-center justify-center bg-[#fff0d1]"
         >
           <motion.h1
             initial={{ opacity: 0, scale: 0.95, filter: "blur(10px)" }}
@@ -37,7 +37,7 @@ export function Preloader() {
               letterSpacing: '0.2em'
             }}
           >
-            Lumina Studio
+            Stryyda Studio
           </motion.h1>
         </motion.div>
       )}

@@ -24,7 +24,7 @@ export function ServicesHero() {
       <div className={styles.container}>
         <div className={styles.content}>
           <SectionLabel>OUR SERVICES</SectionLabel>
-          <RevealText text="Elevating\nyour brand." tag="h1" delay={0.3} className={styles.title} />
+          <RevealText text="Elevating your brand." tag="h1" delay={0.3} className={styles.title} />
           
           <RevealBlock delay={0.8} className={styles.intro}>
             <p>Strategic marketing, specialized SEO, and high-end digital experiences for the design industry.</p>

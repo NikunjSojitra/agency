@@ -66,7 +66,7 @@ export function ProcessSection() {
         <div className="mb-32 flex flex-col items-start justify-between gap-8 md:mb-48 md:flex-row">
           <SectionLabel>OUR PROCESS</SectionLabel>
           <MaskedReveal 
-            text="How we\nwork." 
+            text="How we work." 
             tag="h2" 
             className="text-left text-4xl font-light leading-tight tracking-tight md:text-right md:text-5xl lg:text-6xl" 
             style={{ fontFamily: "var(--font-display)", color: "var(--parchment)" }}

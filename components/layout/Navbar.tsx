@@ -9,8 +9,9 @@ import { useCursor } from '../cursor/useCursor';
 import { MagneticArea } from '../ui/MagneticArea';
 import { cn } from '@/lib/utils';
 import { site } from '@/data/site';
-
 import { LUXURY } from '@/lib/motion';
+import logo from '@/assets/logo.jpeg';
+import Image from 'next/image';
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -20,7 +21,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY >= 80);
+      setScrolled(window.scrollY >= 40);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -41,9 +42,9 @@ export function Navbar() {
   return (
     <>
       <header className={cn(styles.navbar, scrolled && styles.scrolled)}>
-        <div className={styles.container}>
+        <div className={`${styles.container} bg-[#fff0d1 ]`} >
           <Link href="/" className={styles.logo} onMouseEnter={() => setCursorState('hover-link')} onMouseLeave={() => setCursorState('default')}>
-            {site.name}
+            <Image src={logo} alt="Logo" className={styles.logoImage} />
           </Link>
 
           <nav className={styles.desktopNav}>

@@ -15,7 +15,10 @@
 .scrolled {
   padding-top: 16px;
 }
-
+.logoImage{
+  width: 100px;
+  height: 40px;
+}
 .scrolled .container {
   background: rgba(249, 248, 246, 0.85); /* var(--ink) with opacity */
   backdrop-filter: blur(16px) saturate(1.2);
@@ -50,6 +53,9 @@
 .desktopNav {
   display: none;
   gap: 2.5rem;
+}
+.Navbar_scrolled__4eAgn .Navbar_container__TvED7 {
+  min-width: 90% !important;
 }
 
 @media (min-width: 768px) {

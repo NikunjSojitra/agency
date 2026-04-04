@@ -7,7 +7,7 @@
 
 :root {
   /* ─── Color ─────────────────────────────────── */
-  --ink:          #F9F8F6;        /* Light Beige, body bg */
+  --ink:          #fff0d135;        /* Light Beige, body bg */
   --ink-2:        #F0EFEA;        /* Elevated surface */
   --ink-3:        #E8E6DF;        /* Card backgrounds */
   --ink-4:        #DCD9D0;        /* Subtle borders */
@@ -104,4 +104,11 @@ p {
 a {
   text-decoration: none;
   color: inherit;
+}
+.Navbar_scrolled__4eAgn{
+  width: 100% !important;
+}
+
+.Navbar_scrolled__4eAgn .Navbar_container__TvED7 {
+  min-width: 90% !important;
 }
