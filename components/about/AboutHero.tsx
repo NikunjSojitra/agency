@@ -10,7 +10,7 @@ import { RevealText } from '../ui/RevealText';
 export function AboutHero() {
   return (
     <section className={styles.hero}>
-      <div className={styles.bgImage}>
+      {/* <div className={styles.bgImage}>
         <Image
           src="https://picsum.photos/seed/abouthero/1920/1080"
           alt="About Lumina Studio"
@@ -19,23 +19,17 @@ export function AboutHero() {
           className={styles.image}
         />
         <div className={styles.overlay} />
-      </div>
+      </div> */}
 
-      <div className={styles.container}>
+        <div className={styles.container}>
         <div className={styles.content}>
           <SectionLabel>ABOUT AGENCY</SectionLabel>
-          <RevealText text="Obsessed with\nperfection." tag="h1" delay={0.3} className={styles.title} />
+          <div className={styles.titleWrapper}>
+            <RevealText text="Obsessed" tag="h1" className={styles.titleLine1} />
+            <RevealText text="with" tag="h1" delay={0.1} className={styles.titleLine2} />
+            <RevealText text="perfection." tag="h1" delay={0.2} className={styles.titleLine3} />
+          </div>
         </div>
-
-        <motion.div 
-          className={styles.scrollIndicator}
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          transition={{ delay: 1.2, duration: 1 }}
-        >
-          <div className={styles.scrollLine} />
-          <span className={styles.scrollText}>SCROLL</span>
-        </motion.div>
       </div>
     </section>
   );

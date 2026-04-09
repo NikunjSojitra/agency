@@ -3,7 +3,8 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { LUXURY } from '@/lib/motion';
-
+import Image from 'next/image';
+import logo from '@/assets/logo-s.png';
 export function Preloader() {
   const [isLoading, setIsLoading] = useState(true);
 
@@ -23,8 +24,15 @@ export function Preloader() {
           initial={{ y: 0 }}
           exit={{ y: "-100%" }}
           transition={{ duration: 1.2, ease: LUXURY }}
-          className="fixed inset-0 z-[10000] flex items-center justify-center bg-[#fff0d1]"
+          className="fixed inset-0 z-[10000] flex items-center justify-center flex-col bg-[#fff0d1]"
         >
+        <Image
+            src={logo}
+            alt="Stryyda Studio"
+            width={150}
+            height={150}
+            className='pre-logo'
+          />
           <motion.h1
             initial={{ opacity: 0, scale: 0.95, filter: "blur(10px)" }}
             animate={{ opacity: 1, scale: 1, filter: "blur(0px)" }}

@@ -7,62 +7,69 @@
 
 :root {
   /* ─── Color ─────────────────────────────────── */
-  --ink:          #fff0d135;        /* Light Beige, body bg */
-  --ink-2:        #F0EFEA;        /* Elevated surface */
-  --ink-3:        #E8E6DF;        /* Card backgrounds */
-  --ink-4:        #DCD9D0;        /* Subtle borders */
-  --silver:       #4A4A4A;        /* body text */
-  --dust:         #888888;        /* muted / disabled */
-  --parchment:    #1A1A1A;        /* Dark Charcoal, headings */
-  --gold:         #8C7A6B;        /* Muted earth/sand tone */
-  --gold-light:   #A69586;        /* lighter earth tone */
-  --gold-dim:     rgba(140,122,107,0.1);  /* earth tint bg */
-  --white:        #FFFFFF;
+  --ink: #fff0d135; /* Light Beige, body bg */
+  --ink-2: #f0efea; /* Elevated surface */
+  --ink-3: #e8e6df; /* Card backgrounds */
+  --ink-4: #dcd9d0; /* Subtle borders */
+  --silver: #4a4a4a; /* body text */
+  --dust: #888888; /* muted / disabled */
+  --parchment: #1a1a1a; /* Dark Charcoal, headings */
+  --gold: #ca580d; /* Muted earth/sand tone */
+  --gold-light: #a69586; /* lighter earth tone */
+  --gold-dim: rgba(140, 122, 107, 0.1); /* earth tint bg */
+  --white: #ffffff;
 
   /* ─── Typography ────────────────────────────── */
   /* --font-display and --font-ui are injected by Next.js in layout.tsx */
 
   /* Fluid type scale */
-  --text-hero:    clamp(4rem, 10vw, 10rem);
+  --text-hero: clamp(4rem, 10vw, 10rem);
   --text-display: clamp(3rem, 6vw, 6rem);
-  --text-h1:      clamp(2.5rem, 4.5vw, 4.5rem);
-  --text-h2:      clamp(1.8rem, 3vw, 3rem);
-  --text-h3:      clamp(1.2rem, 1.8vw, 1.6rem);
-  --text-body:    clamp(0.9rem, 1vw, 1.1rem);
-  --text-small:   0.8rem;
-  --text-micro:   0.65rem;
+  --text-h1: clamp(2.5rem, 4.5vw, 4.5rem);
+  --text-h2: clamp(1.8rem, 3vw, 3rem);
+  --text-h3: clamp(1.2rem, 1.8vw, 1.6rem);
+  --text-body: clamp(0.9rem, 1vw, 1.1rem);
+  --text-small: 0.8rem;
+  --text-micro: 0.65rem;
 
   /* ─── Spacing ────────────────────────────────── */
   --space-section: clamp(12rem, 18vw, 20rem);
-  --space-gap:     clamp(2rem, 4vw, 4rem);
-  --container:     1440px;
-  --gutter:        clamp(1.5rem, 5vw, 5rem);
+  --space-gap: clamp(2rem, 4vw, 4rem);
+  --container: 1440px;
+  --gutter: clamp(1.5rem, 5vw, 5rem);
 
   /* ─── Motion ─────────────────────────────────── */
-  --ease-luxury:  cubic-bezier(0.16, 1, 0.3, 1);   /* Tidescape smooth out */
-  --ease-smooth:  cubic-bezier(0.43, 0.13, 0.23, 0.96);
-  --ease-spring:  cubic-bezier(0.34, 1.56, 0.64, 1); /* slight overshoot */
-  --dur-fast:     0.6s;
-  --dur-base:     1.0s;
-  --dur-slow:     1.4s;
-  --dur-cinematic:1.8s;
+  --ease-luxury: cubic-bezier(0.16, 1, 0.3, 1); /* Tidescape smooth out */
+  --ease-smooth: cubic-bezier(0.43, 0.13, 0.23, 0.96);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1); /* slight overshoot */
+  --dur-fast: 0.6s;
+  --dur-base: 1s;
+  --dur-slow: 1.4s;
+  --dur-cinematic: 1.8s;
 
   /* ─── Borders / Radius ───────────────────────── */
-  --border-dim:   rgba(0,0,0,0.05);
-  --border-gold:  rgba(140,122,107,0.25);
-  --radius-sm:    4px;
-  --radius-md:    8px;
-  --radius-lg:    16px;
-  --radius-pill:  100px;
+  --border-dim: rgba(0, 0, 0, 0.05);
+  --border-gold: rgba(140, 122, 107, 0.25);
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-pill: 100px;
 }
 
-*, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: auto; background: var(--ink); }
-body { 
-  font-family: var(--font-ui); 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: auto;
+  background: var(--ink);
+}
+body {
+  font-family: var(--font-ui);
   color: var(--silver);
-  background: var(--ink); 
-  overflow-x: hidden; 
+  background: var(--ink);
+  overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   position: relative;
@@ -82,15 +89,30 @@ body::before {
 }
 
 /* Custom scrollbar */
-::-webkit-scrollbar { width: 4px; }
-::-webkit-scrollbar-track { background: var(--ink); }
-::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 2px; }
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: var(--ink);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 2px;
+}
 
 /* Text selection */
-::selection { background: var(--gold-dim); color: var(--parchment); }
+::selection {
+  background: var(--gold-dim);
+  color: var(--parchment);
+}
 
 /* Global typography rules */
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-display);
   color: var(--parchment);
   letter-spacing: -0.02em;
@@ -105,10 +127,114 @@ a {
   text-decoration: none;
   color: inherit;
 }
-.Navbar_scrolled__4eAgn{
+.Navbar_scrolled__4eAgn {
   width: 100% !important;
 }
 
 .Navbar_scrolled__4eAgn .Navbar_container__TvED7 {
   min-width: 90% !important;
+}
+
+.Navbar_cta__fMwNJ,
+.ContactForm_submitBtn__2rUHf {
+  background-color: transparent !important;
+  color: #ca580d !important;
+  border: 1px solid #ca580d !important;
+}
+.Navbar_cta__fMwNJ:hover,
+.ContactForm_submitBtn__2rUHf:hover {
+  color: #fff !important;
+  background-color: #ca580d !important;
+  border: 1px solid #ca580d !important;
+  transition-delay: 0.3s;
+}
+.ServicesClosing_cta__4Z4pK {
+  color: #fff !important;
+  background-color: #ca580d !important;
+  border: 1px solid #ca580d !important;
+}
+
+.ServicesClosing_cta__4Z4pK:hover {
+  background-color: transparent !important;
+  color: #ca580d !important;
+  border: 1px solid #ca580d !important;
+  transition-delay: 2s;
+}
+
+/* .pre-logo{
+  animation: rotate 4s ease-in-out infinite;
+  transition-delay: 2s;
+}
+@keyframes rotate {
+  0% { transform: rotateY(0deg); }
+  50% { transform: rotateY(180deg); }
+  100% { transform: rotateY(360deg); }
+} */
+
+.ContactHero_titleLine2__MOlwS,
+.Navbar_active__fO2Cq,
+.StatsBar_number__hD5GA,
+.StatsBar_label___ATc0 {
+  color: #ca580d !important;
+}
+.Navbar_activeDot__0ofiP {
+  background-color: #ca580d !important;
+}
+.ContactForm_input__LexWi {
+  background-color: transparent !important;
+  border-bottom: 1px solid #ca580d !important;
+}
+.ValuesGrid_card__L_Oju {
+  background-color: #ca590d98 !important;
+  border: 3px solid #fff !important;
+  animation: borderPulse 6s ease-in-out infinite alternate;
+}
+
+@keyframes borderPulse {
+  0% {
+    border-color: #fff;
+  }
+  50% {
+    border-color: #ffd700;
+  }
+  100% {
+    border-color: #fff;
+  }
+}
+.ValuesGrid_name__fngsk,
+.ValuesGrid_desc__JlZkV,
+.ValuesGrid_number__cNSE3 {
+  color: #fff !important;
+}
+.ValuesGrid_header__u276n,
+.TeamGrid_header__7YZUS {
+  margin-bottom: 5rem !important;
+  display: flex;
+  justify-content: space-between;
+}
+.ValuesGrid_section__d3xYK,
+.TeamGrid_section__lAZ2w,
+.StatsBar_section___XSBX {
+  padding: 10rem 0 !important;
+  background-color: transparent !important;
+}
+
+.AboutHero_titleLine1__61wGl, .AboutHero_titleLine3__9PnO9{
+  line-height: 1.2 !important;
+}
+@media (min-width: 768px) {
+  .ContactHero_hero__CX_MG {
+    padding-top: 180px !important;
+    padding-bottom: 180px !important;
+  }
+  .ServicesHero_hero__lj4tz {
+    padding-bottom: 10rem !important;
+  }
+  .ValuesGrid_section__d3xYK,
+  .TeamGrid_section__lAZ2w,
+  .StatsBar_section___XSBX,
+  .Manifesto_section__Y5_80 {
+    padding: 10rem 0 !important;
+    background-color: transparent !important;
+  }
 }

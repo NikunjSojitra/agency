@@ -10,7 +10,7 @@ import { MagneticArea } from '../ui/MagneticArea';
 import { cn } from '@/lib/utils';
 import { site } from '@/data/site';
 import { LUXURY } from '@/lib/motion';
-import logo from '@/assets/logo.jpeg';
+import logo from '@/assets/logo.png';
 import Image from 'next/image';
 
 export function Navbar() {
@@ -21,7 +21,7 @@ export function Navbar() {
 
   useEffect(() => {
     const handleScroll = () => {
-      setScrolled(window.scrollY >= 40);
+      setScrolled(window.scrollY >= 20);
     };
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -44,7 +44,7 @@ export function Navbar() {
       <header className={cn(styles.navbar, scrolled && styles.scrolled)}>
         <div className={`${styles.container} bg-[#fff0d1 ]`} >
           <Link href="/" className={styles.logo} onMouseEnter={() => setCursorState('hover-link')} onMouseLeave={() => setCursorState('default')}>
-            <Image src={logo} alt="Logo" className={styles.logoImage} />
+            <Image src={logo} alt="Logo" className='logo' />
           </Link>
 
           <nav className={styles.desktopNav}>

@@ -33,7 +33,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   }
 
   return (
-    <main className="min-h-screen bg-[var(--ink)] pt-64 pb-56">
+    <main className="min-h-screen bg-[var(--ink)] pt-46 pb-56">
       <div className="mx-auto max-w-[var(--container)] px-6 md:px-12">
         <GsapScrollReveal>
           <SectionLabel>Service</SectionLabel>
@@ -83,7 +83,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
                 className="group inline-flex items-center gap-6 text-xs uppercase tracking-[0.2em] text-[var(--parchment)] transition-colors hover:text-[var(--gold)]"
               >
                 Start a project with us
-                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 transition-all duration-500 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-[var(--ink)]">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 transition-all duration-500 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-[white]">
                   →
                 </span>
               </Link>

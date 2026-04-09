@@ -24,6 +24,7 @@ const openSans = Open_Sans({
 });
 
 import { SmoothScroll } from '@/components/layout/SmoothScroll';
+import { NeatGradientBackground } from '@/components/ui/NeatGradientBackground';
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://lumina.studio'),
@@ -42,6 +43,7 @@ export default function RootLayout({
   return (
     <html lang="en" className={`${playfair.variable} ${openSans.variable}`}>
       <body suppressHydrationWarning>
+        <NeatGradientBackground />
         <SmoothScroll>
           <Preloader />
           <CursorProvider>

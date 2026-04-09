@@ -7,7 +7,7 @@
   padding-top: 24px;
   background: transparent;
   border-bottom: none;
-  transition: all 0.5s var(--ease-luxury);
+  transition: all 1s var(--ease-luxury);
   display: flex;
   justify-content: center;
 }
@@ -22,7 +22,7 @@
 .scrolled .container {
   background: rgba(249, 248, 246, 0.85); /* var(--ink) with opacity */
   backdrop-filter: blur(16px) saturate(1.2);
-  border: 1px solid var(--border-dim);
+  /* border: 1px solid var(--border-dim); */
   border-radius: var(--radius-pill);
   padding: 12px 32px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
@@ -42,12 +42,8 @@
 }
 
 .logo {
-  font-family: var(--font-display);
-  font-weight: 600;
-  font-size: 1.25rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: var(--parchment);
+  width: 100px;
+  height: 40px;
 }
 
 .desktopNav {

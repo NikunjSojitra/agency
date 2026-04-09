@@ -103,7 +103,7 @@ export function AboutSection() {
                 onMouseLeave={() => setCursorState('default')}
               >
                 Our full story 
-                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 transition-all duration-500 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-[var(--ink)]">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full border border-black/10 transition-all duration-500 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-white">
                   →
                 </span>
               </Link>
