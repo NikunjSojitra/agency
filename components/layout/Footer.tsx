@@ -17,7 +17,7 @@ export function Footer() {
   };
 
   return (
-    <footer className={`styles.footer py-20`}>
+    <footer className={`styles.footer py-14`}>
       <div className={styles.container}>
         <div className={styles.ctaSection}>
           <MaskedReveal text="Start something remarkable." tag="h2" className={styles.ctaHeading} />
@@ -43,7 +43,7 @@ export function Footer() {
           </div>
 
           <div className={styles.col}>
-            <SectionLabel>AGENCY</SectionLabel>
+            <SectionLabel className='mb-5'>AGENCY</SectionLabel>
             <nav className={styles.nav}>
               <Link href="/">Home</Link>
               <Link href="/about-us">About Us</Link>
@@ -53,7 +53,7 @@ export function Footer() {
           </div>
 
           <div className={styles.col}>
-            <SectionLabel>SERVICES</SectionLabel>
+            <SectionLabel className='mb-5'>SERVICES</SectionLabel>
             <nav className={styles.nav}>
               <Link href="/services/social-media-marketing">Social Media</Link>
               <Link href="/services/online-advertising">Advertising</Link>
@@ -63,7 +63,7 @@ export function Footer() {
           </div>
 
           <div className={styles.col}>
-            <SectionLabel>REACH US</SectionLabel>
+            <SectionLabel className='mb-5'>REACH US</SectionLabel>
             <div className={styles.contactInfo}>
               <a href={`mailto:${site.email}`}>{site.email}</a>
               <p>London, United Kingdom</p>

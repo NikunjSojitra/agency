@@ -1,13 +1,13 @@
 .hero {
   padding-top: 200px;
-  padding-bottom: 16rem;
+  padding-bottom: 8rem;
   background: var(--ink);
 }
 
 @media (min-width: 768px) {
   .hero {
     padding-top: 180px;
-    padding-bottom: 8rem;
+    padding-bottom: 3rem;
   }
 }
 
@@ -41,7 +41,7 @@
   font-weight: 300;
   font-style: italic;
   font-size: calc(var(--text-hero) * 0.9);
-  color:#ca580d;
+  color: var(--white);
   line-height: 1.2;
   letter-spacing: -0.03em;
 }

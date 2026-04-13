@@ -5,9 +5,9 @@ import { NeatGradient } from "@firecms/neat"
 
 const gradientConfig = {
 colors: [
-  { color: '#fff0d1', enabled: true },   // 100% opacity
-  { color: '#fff0d1cc', enabled: true }, // 80% opacity
-  { color: '#fff0d199', enabled: true }, // 60% opacity
+  { color: '#ca580d', enabled: true },   // 100% opacity
+  { color: '#ca580d', enabled: true }, // 80% opacity
+  { color: '#ca580d', enabled: true }, // 60% opacity
   { color: '#fff0d166', enabled: true }, // 40% opacity
   { color: '#fff0d133', enabled: true }, // 20% opacity
 ],

@@ -44,7 +44,7 @@ export function ContactSplit() {
               </div>
             </div>
 
-            <div className={styles.socials}>
+            {/* <div className={styles.socials}>
               {Object.entries(site.socials).map(([key, url]) => (
                 <MagneticArea key={key}>
                   <a href={url} target="_blank" rel="noopener noreferrer" className={styles.socialLink}>
@@ -52,7 +52,7 @@ export function ContactSplit() {
                   </a>
                 </MagneticArea>
               ))}
-            </div>
+            </div> */}
 
             <motion.div
               className={styles.decorativeStar}

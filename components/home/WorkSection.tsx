@@ -98,7 +98,7 @@ export function WorkSection() {
               onMouseLeave={() => setCursorState('default')}
             >
               All projects 
-              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-black/20 transition-all duration-300 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-[var(--ink)]">
+              <span className="flex h-10 w-10 items-center justify-center rounded-full border border-black/20 transition-all duration-300 group-hover:border-[var(--gold)] group-hover:bg-[var(--gold)] group-hover:text-[var(--white)]">
                 →
               </span>
             </Link>

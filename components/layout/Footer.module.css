@@ -134,7 +134,7 @@
 .backToTop {
   font-family: var(--font-display);
   font-style: italic;
-  color: var(--gold);
+  color: var(--white);
   background: none;
   border: none;
   cursor: pointer;

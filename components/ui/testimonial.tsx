@@ -68,11 +68,11 @@ export const AnimatedTestimonials = ({
   };
 
   return (
-    <div className="mx-auto max-w-[var(--container)] px-6 py-64 md:px-12 md:py-80">
+    <div className="mx-auto max-w-[var(--container)] px-6 py-16">
       <div className="grid grid-cols-1 items-center gap-16 lg:grid-cols-2 lg:gap-24">
         {/* Image Section */}
         <div className="flex justify-center lg:justify-end">
-          <div className="relative h-[400px] w-full max-w-md md:h-[500px]">
+          <div className="relative h-[400px] w-full max-w-md">
             <AnimatePresence>
               {testimonials.map((testimonial, index) => (
                 <motion.div
@@ -115,7 +115,7 @@ export const AnimatedTestimonials = ({
               className="flex flex-col gap-8"
             >
               <p 
-                className="text-3xl font-light leading-relaxed text-[var(--parchment)] md:text-4xl lg:text-5xl"
+                className="text-3xl font-light leading-relaxed text-[var(--parchment)] md:text-3xl lg:text-4xl"
                 style={{ fontFamily: "var(--font-display)" }}
               >
                 &quot;{testimonials[active].quote}&quot;
@@ -136,14 +136,14 @@ export const AnimatedTestimonials = ({
             <button
               onClick={handlePrev}
               aria-label="Previous testimonial"
-              className="group flex h-14 w-14 items-center justify-center rounded-full border border-black/10 bg-[var(--ink-2)] text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--ink)]"
+              className="group flex h-14 w-14 items-center justify-center rounded-full border border-black/10 bg-[var(--ink-2)] text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--white)]"
             >
               <ArrowLeft className="h-5 w-5 transition-transform duration-300 group-hover:-translate-x-1" />
             </button>
             <button
               onClick={handleNext}
               aria-label="Next testimonial"
-              className="group flex h-14 w-14 items-center justify-center rounded-full border border-black/10 bg-[var(--ink-2)] text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--ink)]"
+              className="group flex h-14 w-14 items-center justify-center rounded-full border border-black/10 bg-[var(--ink-2)] text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:bg-[var(--gold)] hover:text-[var(--white)]"
             >
               <ArrowRight className="h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
             </button>

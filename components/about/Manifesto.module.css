@@ -1,13 +1,8 @@
 .section {
-  padding: 16rem 0;
+  padding: 2rem 0;
   background: var(--ink);
 }
 
-@media (min-width: 768px) {
-  .section {
-    padding: 20rem 0;
-  }
-}
 
 .container {
   max-width: var(--container);

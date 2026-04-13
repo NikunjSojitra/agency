@@ -41,7 +41,7 @@
   font-weight: 300;
   font-style: italic;
   font-size: calc(var(--text-hero) * 0.9);
-  color:#ca580d !important;
+  color : var(--white);
   line-height: 1;
   letter-spacing: -0.03em;
 }

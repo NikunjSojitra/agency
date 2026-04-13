@@ -48,24 +48,24 @@ export function AboutSection() {
               <SectionLabel>THE AGENCY</SectionLabel>
             </GsapScrollReveal>
             
-            <div className="mb-12 mt-8">
+            <div className="mb-6 mt-8">
               <MaskedReveal 
                 text="An agency built" 
                 tag="h2" 
-                className="text-5xl font-normal leading-[1.1] tracking-tight md:text-7xl" 
+                className="text-5xl font-normal leading-[1.1] tracking-tight md:text-5xl" 
               />
               <MaskedReveal 
                 text="on obsession." 
                 tag="h2" 
                 delay={0.2}
-                className="text-5xl font-normal leading-[1.1] tracking-tight md:text-7xl" 
-                style={{ fontStyle: "italic", color: "var(--gold)" }}
+                className="text-5xl font-normal leading-[1.1] tracking-tight md:text-5xl" 
+                style={{ fontStyle: "italic", color: "var(--white)" }}
               />
             </div>
 
-            <div className="mb-12 h-px w-full bg-gradient-to-r from-black/10 to-transparent" />
+            <div className="mb-6 h-px w-full bg-gradient-to-r from-black/10 to-transparent" />
 
-            <div className="mb-16 flex flex-col gap-8 text-lg font-light leading-relaxed text-[var(--silver)] md:text-xl">
+            <div className="mb-16 flex flex-col gap-8 text-lg font-light leading-relaxed text-[var(--black)] md:text-xl">
               <GsapScrollReveal delay={0.1}>
                 <p>
                   We are a collective of designers, engineers, and thinkers who believe that extraordinary work requires an unreasonable standard of care.
@@ -78,7 +78,7 @@ export function AboutSection() {
               </GsapScrollReveal>
             </div>
 
-            <div className="mb-16 grid grid-cols-3 gap-8 border-y border-black/10 py-12">
+            <div className="mb-6 grid grid-cols-3 gap-8 border-y border-black/10 py-6">
               {[
                 { num: "12", label: "Experts" },
                 { num: "80+", label: "Projects" },
@@ -88,7 +88,7 @@ export function AboutSection() {
                   <span className="text-4xl font-normal text-[var(--parchment)] md:text-5xl" style={{ fontFamily: "var(--font-display)" }}>
                     {stat.num}
                   </span>
-                  <span className="text-[10px] uppercase tracking-widest text-[var(--dust)]">
+                  <span className="text-[10px] uppercase tracking-widest text-[var(--white)]">
                     {stat.label}
                   </span>
                 </GsapScrollReveal>

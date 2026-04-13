@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Playfair_Display, Open_Sans } from 'next/font/google';
+import { Playfair_Display, Open_Sans, Berkshire_Swash } from 'next/font/google';
 import './globals.css';
 import { CursorProvider } from '@/components/cursor/useCursor';
 import { Cursor } from '@/components/cursor/Cursor';
@@ -22,6 +22,12 @@ const openSans = Open_Sans({
   variable: '--font-ui',
   display: 'swap',
 });
+const berkshire = Berkshire_Swash({
+  subsets: ['latin'],
+  weight: ['400'],
+  variable: '--font-display',
+  display: 'swap',
+});
 
 import { SmoothScroll } from '@/components/layout/SmoothScroll';
 import { NeatGradientBackground } from '@/components/ui/NeatGradientBackground';
@@ -41,9 +47,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${playfair.variable} ${openSans.variable}`}>
+    <html lang="en" className={`${playfair.variable} ${berkshire.variable}`}>
       <body suppressHydrationWarning>
-        <NeatGradientBackground />
+        {/* <NeatGradientBackground /> */}
         <SmoothScroll>
           <Preloader />
           <CursorProvider>

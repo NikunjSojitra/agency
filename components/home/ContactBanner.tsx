@@ -31,7 +31,7 @@ export function ContactBanner() {
       <div className="relative z-10 mx-auto flex w-full max-w-[var(--container)] flex-col items-center justify-center px-6 text-center md:px-12">
         <GsapScrollReveal scale={0.95} blur={10} className="flex flex-col items-center">
           <div className="mb-8 flex flex-col items-center gap-4">
-            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--gold)]">
+            <span className="text-xs font-semibold uppercase tracking-[0.3em] text-[var(--black)]">
               Ready to start?
             </span>
             <div className="h-12 w-[1px] bg-gradient-to-b from-[var(--gold)] to-transparent" />
@@ -41,21 +41,21 @@ export function ContactBanner() {
             <MaskedReveal 
               text="Let's make" 
               tag="h2" 
-              className="text-6xl font-light leading-[1.1] tracking-tight md:text-8xl lg:text-9xl" 
+              className="text-6xl font-light leading-[1.1] tracking-tight" 
               style={{ fontFamily: "var(--font-display)", color: "var(--parchment)" }}
             />
             <MaskedReveal 
               text="something" 
               tag="h2" 
               delay={0.1} 
-              className="text-6xl font-light italic leading-[1.1] tracking-tight text-[var(--gold)] md:text-8xl lg:text-9xl" 
+              className="text-6xl font-light italic leading-[1.1] tracking-tight text-[var(--gold)] " 
               style={{ fontFamily: "var(--font-display)" }}
             />
             <MaskedReveal 
               text="remarkable." 
               tag="h2" 
               delay={0.2} 
-              className="text-6xl font-light leading-[1.1] tracking-tight md:text-8xl lg:text-9xl" 
+              className="text-6xl font-light leading-[1.1] tracking-tight" 
               style={{ fontFamily: "var(--font-display)", color: "var(--parchment)" }}
             />
           </div>
@@ -64,7 +64,7 @@ export function ContactBanner() {
             <MagneticArea>
               <Link
                 href="/contact"
-                className="group relative flex h-16 items-center justify-center overflow-hidden rounded-full bg-[var(--parchment)] px-10 text-sm uppercase tracking-widest text-[var(--ink)] transition-transform hover:scale-105"
+                className="group relative flex h-12 items-center justify-center overflow-hidden rounded-full bg-[var(--white)] px-6 text-sm uppercase tracking-widest text-[var(--white)] transition-transform hover:scale-105"
                 onMouseEnter={() => setCursorState('hover-link')}
                 onMouseLeave={() => setCursorState('default')}
               >
@@ -79,7 +79,7 @@ export function ContactBanner() {
             <MagneticArea>
               <a
                 href={`mailto:${site.email}`}
-                className="group relative flex h-16 items-center justify-center rounded-full border border-black/20 px-10 text-sm uppercase tracking-widest text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:text-[var(--gold)]"
+                className="group relative flex h-12 items-center justify-center rounded-full border border-black/20 px-6 text-sm uppercase tracking-widest text-[var(--parchment)] transition-colors hover:border-[var(--gold)] hover:text-[var(--gold)]"
                 onMouseEnter={() => setCursorState('hover-link')}
                 onMouseLeave={() => setCursorState('default')}
               >

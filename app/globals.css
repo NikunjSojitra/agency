@@ -7,18 +7,19 @@
 
 :root {
   /* ─── Color ─────────────────────────────────── */
-  --ink: #fff0d135; /* Light Beige, body bg */
+  --ink: #d2691e; /* Light Beige, body bg #8c5144*/
   --ink-2: #f0efea; /* Elevated surface */
   --ink-3: #e8e6df; /* Card backgrounds */
   --ink-4: #dcd9d0; /* Subtle borders */
-  --silver: #4a4a4a; /* body text */
-  --dust: #888888; /* muted / disabled */
+  --silver: #000; /* body text */
+  --dust: #000; /* muted / disabled */
   --parchment: #1a1a1a; /* Dark Charcoal, headings */
   --gold: #ca580d; /* Muted earth/sand tone */
   --gold-light: #a69586; /* lighter earth tone */
   --gold-dim: rgba(140, 122, 107, 0.1); /* earth tint bg */
   --white: #ffffff;
-
+  --black: #000000;
+  --update-color: #3f0e04; /* for "New" badge and highlights */
   /* ─── Typography ────────────────────────────── */
   /* --font-display and --font-ui are injected by Next.js in layout.tsx */
 
@@ -108,16 +109,25 @@ body::before {
 
 /* Global typography rules */
 h1,
-h2,
+h2
+ {
+  font-family: var(--font-display);
+  color:#3f0e04;
+  letter-spacing: -0.02em;
+  font-weight: 400;
+}
+
 h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-display);
-  color: var(--parchment);
+  font-family: var(--font-ui);
+  color:#3f0e04;
   letter-spacing: -0.02em;
   font-weight: 400;
 }
+
+
 
 p {
   line-height: 1.6;
@@ -135,14 +145,12 @@ a {
   min-width: 90% !important;
 }
 
-.Navbar_cta__fMwNJ,
-.ContactForm_submitBtn__2rUHf {
+.Navbar_cta__fMwNJ {
   background-color: transparent !important;
   color: #ca580d !important;
   border: 1px solid #ca580d !important;
 }
-.Navbar_cta__fMwNJ:hover,
-.ContactForm_submitBtn__2rUHf:hover {
+.Navbar_cta__fMwNJ:hover {
   color: #fff !important;
   background-color: #ca580d !important;
   border: 1px solid #ca580d !important;
@@ -171,19 +179,14 @@ a {
   100% { transform: rotateY(360deg); }
 } */
 
-.ContactHero_titleLine2__MOlwS,
-.Navbar_active__fO2Cq,
-.StatsBar_number__hD5GA,
-.StatsBar_label___ATc0 {
+
+.Navbar_active__fO2Cq {
   color: #ca580d !important;
 }
 .Navbar_activeDot__0ofiP {
   background-color: #ca580d !important;
 }
-.ContactForm_input__LexWi {
-  background-color: transparent !important;
-  border-bottom: 1px solid #ca580d !important;
-}
+
 .ValuesGrid_card__L_Oju {
   background-color: #ca590d98 !important;
   border: 3px solid #fff !important;
@@ -213,8 +216,7 @@ a {
   justify-content: space-between;
 }
 .ValuesGrid_section__d3xYK,
-.TeamGrid_section__lAZ2w,
-.StatsBar_section___XSBX {
+.TeamGrid_section__lAZ2w {
   padding: 10rem 0 !important;
   background-color: transparent !important;
 }
@@ -231,9 +233,7 @@ a {
     padding-bottom: 10rem !important;
   }
   .ValuesGrid_section__d3xYK,
-  .TeamGrid_section__lAZ2w,
-  .StatsBar_section___XSBX,
-  .Manifesto_section__Y5_80 {
+  .TeamGrid_section__lAZ2w {
     padding: 10rem 0 !important;
     background-color: transparent !important;
   }

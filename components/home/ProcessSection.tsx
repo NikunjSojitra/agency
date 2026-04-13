@@ -63,7 +63,7 @@ export function ProcessSection() {
   return (
     <section ref={sectionRef} className="bg-[var(--ink)] py-20">
       <div className="mx-auto max-w-[var(--container)] px-6 md:px-12">
-        <div className="mb-32 flex flex-col items-start justify-between gap-8 md:mb-48 md:flex-row">
+        <div className="mb-10 flex flex-col items-start justify-between gap-8 md:flex-row">
           <SectionLabel>OUR PROCESS</SectionLabel>
           <MaskedReveal 
             text="How we work." 
@@ -125,7 +125,7 @@ export function ProcessSection() {
 
                     <div className="flex items-center gap-6">
                       <span 
-                        className="text-5xl font-light text-[var(--gold)] md:text-6xl"
+                        className="text-5xl font-light text-[var(--white)] md:text-6xl"
                         style={{ fontFamily: "var(--font-display)" }}
                       >
                         {step.id}

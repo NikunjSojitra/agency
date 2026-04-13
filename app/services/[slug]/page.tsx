@@ -33,7 +33,7 @@ export default async function ServiceDetailPage({ params }: PageProps) {
   }
 
   return (
-    <main className="min-h-screen bg-[var(--ink)] pt-46 pb-56">
+    <main className="min-h-screen bg-[var(--ink)] pt-46 pb-16">
       <div className="mx-auto max-w-[var(--container)] px-6 md:px-12">
         <GsapScrollReveal>
           <SectionLabel>Service</SectionLabel>

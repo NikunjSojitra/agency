@@ -1,15 +1,10 @@
 .section {
-  background: var(--ink-2);
+  background: var(--ink);
   border-top: 1px solid var(--border-dim);
   border-bottom: 1px solid var(--border-dim);
-  padding: 16rem 0;
+  padding: 3rem 0;
 }
 
-@media (min-width: 768px) {
-  .section {
-    padding: 20rem 0;
-  }
-}
 
 .container {
   max-width: var(--container);
@@ -43,14 +38,14 @@
   font-family: var(--font-display);
   font-weight: 300;
   font-size: var(--text-display);
-  color: var(--gold);
+  color: var(--update-color);
   line-height: 1;
 }
 
 .label {
   font-family: var(--font-ui);
   font-size: var(--text-small);
-  color: var(--dust);
+  color: var(--white);
   text-transform: uppercase;
   letter-spacing: 0.2em;
 }
